@@ -3,8 +3,7 @@ Excel dashboard for a 12-team league season: matchweek selector, live standings,
 # Matchweek Dashboard
 
 An Excel dashboard for a 12-team league season (132 matches, 22 matchweeks).
-
-![Dashboard](dashboard.png)
+![Dashboard](matchweek_dashboard.png)
 
 ## What's inside
 - Dashboard: matchweek selector, KPI tiles, ranked league table, results list, 5 charts
